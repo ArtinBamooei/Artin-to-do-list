@@ -1,6 +1,6 @@
 {
   "source": "TGJU",
-  "checkedAt": "2026-12-18T07:55:19Z",
+  "checkedAt": "2026-12-18T14:46:28Z",
   "scheduleMinutes": 5,
   "successfulItems": [
     "usd",
@@ -16,7 +16,7 @@
       "source": "TGJU",
       "sourceUrl": "https://www.tgju.org/profile/price_dollar_rl",
       "sourceDate": "26 آذر",
-      "fetchedAt": "2026-12-18T07:55:18Z",
+      "fetchedAt": "2026-12-18T14:46:28Z",
       "stale": false,
       "label": "دلار آزاد"
     },
@@ -26,7 +26,7 @@
       "source": "TGJU",
       "sourceUrl": "https://www.tgju.org/profile/geram18",
       "sourceDate": "26 آذر",
-      "fetchedAt": "2026-12-18T07:55:19Z",
+      "fetchedAt": "2026-12-18T14:46:28Z",
       "stale": false,
       "label": "طلای ۱۸ عیار"
     },
@@ -35,21 +35,21 @@
       "unit": "IRR",
       "source": "TGJU",
       "sourceUrl": "https://www.tgju.org/profile/price_eur",
-      "sourceDate": "26 آذر",
-      "fetchedAt": "2026-12-18T07:55:19Z",
+      "sourceDate": null,
+      "fetchedAt": "2026-12-18T14:46:28Z",
       "stale": false,
       "label": "یورو"
     },
     "oil": {
-      "price": 89.3324,
+      "price": 89.56,
       "unit": "USD/barrel",
       "source": "TGJU",
       "sourceUrl": "https://www.tgju.org/profile/energy-brent-oil",
-      "sourceDate": "11:12:24",
-      "fetchedAt": "2026-12-18T07:55:19Z",
+      "sourceDate": "18:11:04",
+      "fetchedAt": "2026-12-18T14:46:28Z",
       "stale": false,
       "label": "نفت برنت"
     }
   },
-  "lastAttemptAt": "2026-12-18T07:55:16Z"
+  "lastAttemptAt": "2026-12-18T14:46:26Z"
 }
