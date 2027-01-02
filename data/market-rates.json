@@ -1,32 +1,33 @@
 {
   "source": "TGJU",
-  "checkedAt": "2027-01-02T01:32:05Z",
+  "checkedAt": "2027-01-02T08:26:22Z",
   "scheduleMinutes": 5,
   "successfulItems": [
     "usd",
-    "eur",
     "gold",
     "oil"
   ],
-  "failedItems": {},
+  "failedItems": {
+    "eur": "ValueError: TGJU response is too short; possible block or incomplete page"
+  },
   "items": {
     "usd": {
-      "price": 2949400.0,
+      "price": 2920000.0,
       "unit": "IRR",
       "source": "TGJU",
       "sourceUrl": "https://www.tgju.org/profile/price_dollar_rl",
-      "sourceDate": "10 دی",
-      "fetchedAt": "2027-01-02T01:32:04Z",
+      "sourceDate": "11:49:56",
+      "fetchedAt": "2027-01-02T08:26:22Z",
       "stale": false,
       "label": "دلار آزاد"
     },
     "gold": {
-      "price": 253308000.0,
+      "price": 246422000.0,
       "unit": "IRR",
       "source": "TGJU",
       "sourceUrl": "https://www.tgju.org/profile/geram18",
-      "sourceDate": "10 دی",
-      "fetchedAt": "2027-01-02T01:32:05Z",
+      "sourceDate": "11:51:56",
+      "fetchedAt": "2027-01-02T08:26:22Z",
       "stale": false,
       "label": "طلای ۱۸ عیار"
     },
@@ -37,8 +38,10 @@
       "sourceUrl": "https://www.tgju.org/profile/price_eur",
       "sourceDate": "10 دی",
       "fetchedAt": "2027-01-02T01:32:04Z",
-      "stale": false,
-      "label": "یورو"
+      "stale": true,
+      "label": "یورو",
+      "lastError": "ValueError: TGJU response is too short; possible block or incomplete page",
+      "lastAttemptAt": "2027-01-02T08:26:19Z"
     },
     "oil": {
       "price": 90.33,
@@ -46,10 +49,10 @@
       "source": "TGJU",
       "sourceUrl": "https://www.tgju.org/profile/energy-brent-oil",
       "sourceDate": "11 دي",
-      "fetchedAt": "2027-01-02T01:32:05Z",
+      "fetchedAt": "2027-01-02T08:26:22Z",
       "stale": false,
       "label": "نفت برنت"
     }
   },
-  "lastAttemptAt": "2027-01-02T01:32:02Z"
+  "lastAttemptAt": "2027-01-02T08:26:19Z"
 }
